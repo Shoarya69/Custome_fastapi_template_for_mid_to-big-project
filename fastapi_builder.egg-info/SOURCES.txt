@@ -1,0 +1,11 @@
+setup.py
+fastapi_builder/__init__.py
+fastapi_builder/copy_code.py
+fastapi_builder/file_writer.py
+fastapi_builder/main.py
+fastapi_builder/template.py
+fastapi_builder.egg-info/PKG-INFO
+fastapi_builder.egg-info/SOURCES.txt
+fastapi_builder.egg-info/dependency_links.txt
+fastapi_builder.egg-info/entry_points.txt
+fastapi_builder.egg-info/top_level.txt
